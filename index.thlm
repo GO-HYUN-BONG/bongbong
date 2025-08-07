@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>갤러리 예시</title>
+    <style>
+        /* 갤러리 컨테이너 스타일 */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 16px;
+            padding: 16px;
+        }
+
+        /* 이미지 스타일 */
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        /* 이미지 호버 효과 */
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>나의 이미지 갤러리</h1>
+
+    <div class="gallery">
+        <img src="https://via.placeholder.com/200x150" alt="이미지 1">
+        <img src="https://via.placeholder.com/200x150" alt="이미지 2">
+        <img src="https://via.placeholder.com/200x150" alt="이미지 3">
+        <img src="https://via.placeholder.com/200x150" alt="이미지 4">
+        <img src="https://via.placeholder.com/200x150" alt="이미지 5">
+        <img src="https://via.placeholder.com/200x150" alt="이미지 6">
+    </div>
+
+</body>
+</html>
